@@ -119,6 +119,14 @@
       "status": "unpatched",
       "first_seen": "2026-11-26",
       "last_reported": "2026-11-26"
+    },
+    {
+      "id": "GHSA-ghv9-86vm-4v8m",
+      "package": "cross-spawn (npm)",
+      "cvss": 9.2,
+      "status": "patched",
+      "first_seen": "2026-12-01",
+      "last_reported": "2026-12-01"
     }
   ],
   "ai": [
@@ -221,6 +229,11 @@
       "id": "openai/healthcare-model-configs",
       "type": "recurso novo de API",
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "mistral/multimodal-embed",
+      "type": "modelo novo",
+      "first_seen": "2026-12-01"
     }
   ]
 }
