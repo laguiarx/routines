@@ -127,6 +127,14 @@
       "status": "patched",
       "first_seen": "2026-12-01",
       "last_reported": "2026-12-01"
+    },
+    {
+      "id": "GHSA-p6vx-979v-rg4c",
+      "package": "seroval (npm)",
+      "cvss": 9.8,
+      "status": "patched",
+      "first_seen": "2026-12-03",
+      "last_reported": "2026-12-03"
     }
   ],
   "ai": [
@@ -234,6 +242,26 @@
       "id": "mistral/multimodal-embed",
       "type": "modelo novo",
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "google/gemini-4-live",
+      "type": "modelo novo",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "google/gemini-4-live-translate",
+      "type": "modelo novo",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "mistral/glm-5.4-mistral-cloud",
+      "type": "disponibilidade",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "google/gemini-4-carbon-pricing",
+      "type": "preço/disponibilidade",
+      "first_seen": "2026-12-03"
     }
   ]
 }
