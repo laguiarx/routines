@@ -262,6 +262,21 @@
       "id": "google/gemini-4-carbon-pricing",
       "type": "preço/disponibilidade",
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "alibaba/qwen4-35b-a3b",
+      "type": "modelo novo",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "google/gemini-mid-conversation-instructions",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "mistral/crash-dynamics",
+      "type": "modelo novo",
+      "first_seen": "2026-12-04"
     }
   ]
 }
