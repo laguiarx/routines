@@ -135,6 +135,22 @@
       "status": "patched",
       "first_seen": "2026-12-03",
       "last_reported": "2026-12-03"
+    },
+    {
+      "id": "RUSTSEC-2026-0637",
+      "package": "wasmtime (crates.io)",
+      "cvss": 9.8,
+      "status": "patched",
+      "first_seen": "2026-12-05",
+      "last_reported": "2026-12-05"
+    },
+    {
+      "id": "RUSTSEC-2026-0634",
+      "package": "wasmtime (crates.io)",
+      "cvss": 9.8,
+      "status": "patched",
+      "first_seen": "2026-12-05",
+      "last_reported": "2026-12-05"
     }
   ],
   "ai": [
