@@ -293,6 +293,16 @@
       "id": "mistral/crash-dynamics",
       "type": "modelo novo",
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "google/gemini-4-durable-implicit-caching",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "openai/admin-api-org-settings",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-06"
     }
   ]
 }
