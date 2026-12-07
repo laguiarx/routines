@@ -1,22 +1,6 @@
 {
   "security": [
     {
-      "id": "GHSA-4xm8-rg9h-jhq2",
-      "package": "signalk-server",
-      "cvss": 9.8,
-      "status": "patched",
-      "first_seen": "2026-10-31",
-      "last_reported": "2026-10-31"
-    },
-    {
-      "id": "malicious:screenshot-desktop@1.16.0",
-      "package": "screenshot-desktop (npm)",
-      "cvss": null,
-      "status": "malicious-flagged",
-      "first_seen": "2026-11-05",
-      "last_reported": "2026-11-05"
-    },
-    {
       "id": "GHSA-xqc2-xf4c-x3h3",
       "package": "react-server-dom-* (RSC)",
       "cvss": null,
@@ -154,41 +138,6 @@
     }
   ],
   "ai": [
-    {
-      "id": "google/gemini-computer-use-ga",
-      "type": "recurso novo de API",
-      "first_seen": "2026-10-31"
-    },
-    {
-      "id": "openai/gpt-6-rosalind",
-      "type": "modelo novo",
-      "first_seen": "2026-10-31"
-    },
-    {
-      "id": "moonshot/kimi-k3.1-pro",
-      "type": "modelo novo",
-      "first_seen": "2026-11-05"
-    },
-    {
-      "id": "openai/gpt-image-2.6",
-      "type": "modelo novo",
-      "first_seen": "2026-11-05"
-    },
-    {
-      "id": "google/gemini-api-office-files",
-      "type": "recurso novo de API",
-      "first_seen": "2026-11-05"
-    },
-    {
-      "id": "openai/gpt-6-cyber",
-      "type": "modelo novo",
-      "first_seen": "2026-11-06"
-    },
-    {
-      "id": "google/gemini-omni-1.2-flash",
-      "type": "modelo novo",
-      "first_seen": "2026-11-06"
-    },
     {
       "id": "anthropic/claude-fable-5.2-mythos-5.2",
       "type": "modelo novo",
