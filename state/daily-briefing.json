@@ -135,6 +135,14 @@
       "status": "patched",
       "first_seen": "2026-12-05",
       "last_reported": "2026-12-05"
+    },
+    {
+      "id": "GHSA-qmhq-mh7j-xr7c",
+      "package": "mongodb (npm)",
+      "cvss": null,
+      "status": "patched",
+      "first_seen": "2026-12-09",
+      "last_reported": "2026-12-09"
     }
   ],
   "ai": [
@@ -252,6 +260,26 @@
       "id": "openai/admin-api-org-settings",
       "type": "recurso novo de API",
       "first_seen": "2026-12-06"
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "type": "modelo novo",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "google/managed-agents-dashboard",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "google/lyria-realtime-deprecation",
+      "type": "preço/disponibilidade",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "openai/java-sdk-5.0",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-09"
     }
   ]
 }
