@@ -333,6 +333,21 @@
       "id": "google/magenta-realtime-3",
       "type": "modelo novo",
       "first_seen": "2026-12-10"
+    },
+    {
+      "id": "google/gemini-transcribe-1",
+      "type": "modelo novo",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "google/gemini-transcribe-live-1",
+      "type": "modelo novo",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "google/gemini-omni-1.1-flash-deprecation",
+      "type": "preço/disponibilidade",
+      "first_seen": "2026-12-11"
     }
   ]
 }
