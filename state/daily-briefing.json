@@ -191,6 +191,22 @@
       "status": "patched",
       "first_seen": "2026-12-10",
       "last_reported": "2026-12-10"
+    },
+    {
+      "id": "GHSA-hmvv-g278-4x95",
+      "package": "@convex-dev/auth (npm)",
+      "cvss": null,
+      "status": "patched",
+      "first_seen": "2026-12-12",
+      "last_reported": "2026-12-12"
+    },
+    {
+      "id": "GHSA-xv5j-cwgj-22r4",
+      "package": "@circleci/mcp-server-circleci (npm)",
+      "cvss": null,
+      "status": "patched",
+      "first_seen": "2026-12-12",
+      "last_reported": "2026-12-12"
     }
   ],
   "ai": [
@@ -348,6 +364,21 @@
       "id": "google/gemini-omni-1.1-flash-deprecation",
       "type": "preço/disponibilidade",
       "first_seen": "2026-12-11"
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "type": "modelo novo",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "openai/persistent-reasoning-beta",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "google/gemini-4-caching-pricing-2027",
+      "type": "preço/disponibilidade",
+      "first_seen": "2026-12-12"
     }
   ]
 }
