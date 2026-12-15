@@ -167,6 +167,30 @@
       "status": "patched",
       "first_seen": "2026-12-12",
       "last_reported": "2026-12-12"
+    },
+    {
+      "id": "GHSA-v5f6-vr9p-5pr6",
+      "package": "@convex-dev/auth (npm)",
+      "cvss": 9.3,
+      "status": "patched",
+      "first_seen": "2026-12-15",
+      "last_reported": "2026-12-15"
+    },
+    {
+      "id": "GHSA-8294-qrgq-r2pw",
+      "package": "@convex-dev/auth (npm)",
+      "cvss": 9.3,
+      "status": "patched",
+      "first_seen": "2026-12-15",
+      "last_reported": "2026-12-15"
+    },
+    {
+      "id": "GHSA-9gvv-qjj3-2p6g",
+      "package": "flowise (npm)",
+      "cvss": null,
+      "status": "patched",
+      "first_seen": "2026-12-15",
+      "last_reported": "2026-12-15"
     }
   ],
   "ai": [
@@ -319,6 +343,16 @@
       "id": "google/gemini-4-caching-pricing-2027",
       "type": "preço/disponibilidade",
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "type": "modelo novo",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "openai/skydive",
+      "type": "recurso novo",
+      "first_seen": "2026-12-15"
     }
   ]
 }
