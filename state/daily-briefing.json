@@ -353,6 +353,21 @@
       "id": "openai/skydive",
       "type": "recurso novo",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "google/gemini-decision-2",
+      "type": "modelo novo",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "google/lyria-4-ga",
+      "type": "modelo novo",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "google/gemini-4-argon-deprecation",
+      "type": "preço/disponibilidade",
+      "first_seen": "2026-12-16"
     }
   ]
 }
