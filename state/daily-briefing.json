@@ -191,6 +191,14 @@
       "status": "patched",
       "first_seen": "2026-12-15",
       "last_reported": "2026-12-15"
+    },
+    {
+      "id": "GHSA-p4f5-76q4-ffq7",
+      "package": "vite, vite-plus (npm) / CVE-2026-140097",
+      "cvss": 9.1,
+      "status": "patched",
+      "first_seen": "2026-12-17",
+      "last_reported": "2026-12-17"
     }
   ],
   "ai": [
@@ -368,6 +376,31 @@
       "id": "google/gemini-4-argon-deprecation",
       "type": "preço/disponibilidade",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "google/gemini-live-1",
+      "type": "modelo novo",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "google/gemini-live-duplex-1",
+      "type": "modelo novo",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "google/live-interactions-api",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "openai/agents-api-outcome",
+      "type": "recurso novo de API",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "openai/fine-tuning-shutdown",
+      "type": "preço/disponibilidade",
+      "first_seen": "2026-12-17"
     }
   ]
 }
