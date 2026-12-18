@@ -199,6 +199,14 @@
       "status": "patched",
       "first_seen": "2026-12-17",
       "last_reported": "2026-12-17"
+    },
+    {
+      "id": "CVE-2026-143945",
+      "package": "node (26.x < 26.15.1; JSON.parse V8)",
+      "cvss": null,
+      "status": "patched",
+      "first_seen": "2026-12-18",
+      "last_reported": "2026-12-18"
     }
   ],
   "ai": [
@@ -401,6 +409,11 @@
       "id": "openai/fine-tuning-shutdown",
       "type": "preço/disponibilidade",
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "mistral/mistral-5-nano-flash",
+      "type": "modelo novo",
+      "first_seen": "2026-12-18"
     }
   ]
 }
