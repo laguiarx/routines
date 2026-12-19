@@ -203,10 +203,10 @@
     {
       "id": "CVE-2026-143945",
       "package": "node (26.x < 26.15.1; JSON.parse V8)",
-      "cvss": null,
+      "cvss": 9.8,
       "status": "patched",
       "first_seen": "2026-12-18",
-      "last_reported": "2026-12-18"
+      "last_reported": "2026-12-19"
     }
   ],
   "ai": [
@@ -414,6 +414,21 @@
       "id": "mistral/mistral-5-nano-flash",
       "type": "modelo novo",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "google/gemini-helium",
+      "type": "modelo novo",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "openai/gpt-live-1.2",
+      "type": "modelo novo",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "mistral/nemochonk-preview",
+      "type": "modelo novo (open-weight, preview)",
+      "first_seen": "2026-12-19"
     }
   ]
 }
