@@ -207,6 +207,62 @@
       "status": "patched",
       "first_seen": "2026-12-18",
       "last_reported": "2026-12-20"
+    },
+    {
+      "id": "GHSA-jg5c-8mvg-5wph",
+      "package": "pnpm (npm) / CVE-2026-145650",
+      "cvss": 10.0,
+      "status": "patched",
+      "first_seen": "2026-12-23",
+      "last_reported": "2026-12-23"
+    },
+    {
+      "id": "GHSA-j89j-5m6r-cr2q",
+      "package": "vm2 (npm) / CVE-2026-93603",
+      "cvss": 10.0,
+      "status": "patched",
+      "first_seen": "2026-12-23",
+      "last_reported": "2026-12-23"
+    },
+    {
+      "id": "GHSA-6454-5x88-m6jw",
+      "package": "vm2 (npm) / CVE-2026-93606",
+      "cvss": 10.0,
+      "status": "patched",
+      "first_seen": "2026-12-23",
+      "last_reported": "2026-12-23"
+    },
+    {
+      "id": "malicious:@okki-aireach/aireach-cli@*",
+      "package": "@okki-aireach/aireach-cli (npm)",
+      "cvss": null,
+      "status": "malicious-flagged",
+      "first_seen": "2026-12-23",
+      "last_reported": "2026-12-23"
+    },
+    {
+      "id": "malicious:@okki-aireach/aireach-cli-linux-x64@*",
+      "package": "@okki-aireach/aireach-cli-linux-x64 (npm)",
+      "cvss": null,
+      "status": "malicious-flagged",
+      "first_seen": "2026-12-23",
+      "last_reported": "2026-12-23"
+    },
+    {
+      "id": "malicious:@okkishops/social-cli@*",
+      "package": "@okkishops/social-cli (npm)",
+      "cvss": null,
+      "status": "malicious-flagged",
+      "first_seen": "2026-12-23",
+      "last_reported": "2026-12-23"
+    },
+    {
+      "id": "malicious:@okkishops/social-cli-linux-x64@*",
+      "package": "@okkishops/social-cli-linux-x64 (npm)",
+      "cvss": null,
+      "status": "malicious-flagged",
+      "first_seen": "2026-12-23",
+      "last_reported": "2026-12-23"
     }
   ],
   "ai": [
