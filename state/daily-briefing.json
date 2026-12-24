@@ -1,46 +1,6 @@
 {
   "security": [
     {
-      "id": "malicious:@univerjs-pro/sheets-pivot-chart@1.5.0",
-      "package": "@univerjs-pro/sheets-pivot-chart (npm)",
-      "cvss": null,
-      "status": "malicious-flagged",
-      "first_seen": "2026-11-16",
-      "last_reported": "2026-11-16"
-    },
-    {
-      "id": "malicious:vant@4.9.11",
-      "package": "vant (npm)",
-      "cvss": null,
-      "status": "malicious-flagged",
-      "first_seen": "2026-11-18",
-      "last_reported": "2026-11-18"
-    },
-    {
-      "id": "GHSA-pfwx-xjp4-qxcj",
-      "package": "atomic-server (crates.io)",
-      "cvss": 9.8,
-      "status": "unpatched",
-      "first_seen": "2026-11-19",
-      "last_reported": "2026-11-19"
-    },
-    {
-      "id": "GHSA-mc8w-wjhw-45x5",
-      "package": "ep_etherpad-lite (npm)",
-      "cvss": 9.8,
-      "status": "patched",
-      "first_seen": "2026-11-20",
-      "last_reported": "2026-11-20"
-    },
-    {
-      "id": "GHSA-833v-v58w-294h",
-      "package": "@doist/todoist-mcp (npm)",
-      "cvss": 9.3,
-      "status": "patched",
-      "first_seen": "2026-11-20",
-      "last_reported": "2026-11-20"
-    },
-    {
       "id": "GHSA-2r3w-c2vx-fv5g",
       "package": "xo-server (npm, Xen Orchestra)",
       "cvss": 9.8,
@@ -263,44 +223,25 @@
       "status": "malicious-flagged",
       "first_seen": "2026-12-23",
       "last_reported": "2026-12-23"
+    },
+    {
+      "id": "GHSA-jvc2-9prg-ffvc",
+      "package": "arrayref 0.3.10 (crates.io) / CVE-2026-77651, malicious build dep",
+      "cvss": 9.8,
+      "status": "unpatched",
+      "first_seen": "2026-12-24",
+      "last_reported": "2026-12-24"
+    },
+    {
+      "id": "GHSA-3pr5-x7xf-mg4g",
+      "package": "openapi-typescript-codegen (npm) / CVE-2026-108551",
+      "cvss": 9.8,
+      "status": "unpatched",
+      "first_seen": "2026-12-24",
+      "last_reported": "2026-12-24"
     }
   ],
   "ai": [
-    {
-      "id": "openai/gpt-6.2-astra-sol",
-      "type": "modelo novo",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "openai/responses-background-window",
-      "type": "recurso novo de API",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "google/gemini-4-neon",
-      "type": "modelo novo",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "google/genie-4",
-      "type": "modelo novo",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "google/gemini-tool-retrieval",
-      "type": "recurso novo de API",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "openai/gpt-live-1.1",
-      "type": "modelo novo",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "alibaba/qwen4-max",
-      "type": "modelo novo",
-      "first_seen": "2026-11-20"
-    },
     {
       "id": "openai/chat-latest-update",
       "type": "recurso novo de API",
