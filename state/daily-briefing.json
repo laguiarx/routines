@@ -1,14 +1,6 @@
 {
   "security": [
     {
-      "id": "GHSA-crj3-q72p-ggqm",
-      "package": "@waline/client (npm)",
-      "cvss": 9.3,
-      "status": "unpatched",
-      "first_seen": "2026-11-26",
-      "last_reported": "2026-11-26"
-    },
-    {
       "id": "GHSA-ghv9-86vm-4v8m",
       "package": "cross-spawn (npm)",
       "cvss": 9.2,
