@@ -215,6 +215,14 @@
       "status": "unpatched",
       "first_seen": "2026-12-24",
       "last_reported": "2026-12-24"
+    },
+    {
+      "id": "GHSA-h42g-x9f9-rgvr",
+      "package": "vnu-jar / nu.validator:validator (npm/Maven) / CVE-2026-161211",
+      "cvss": 9.8,
+      "status": "patched",
+      "first_seen": "2026-12-29",
+      "last_reported": "2026-12-29"
     }
   ],
   "ai": [
