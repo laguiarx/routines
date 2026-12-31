@@ -223,6 +223,14 @@
       "status": "patched",
       "first_seen": "2026-12-29",
       "last_reported": "2026-12-29"
+    },
+    {
+      "id": "GHSA-764j-84wf-2r33",
+      "package": "brotlic-sys (crates.io) / CVE-2026-111497, OOB write",
+      "cvss": null,
+      "status": "patched",
+      "first_seen": "2026-12-31",
+      "last_reported": "2026-12-31"
     }
   ],
   "ai": [
