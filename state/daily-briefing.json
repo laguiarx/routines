@@ -1,14 +1,6 @@
 {
   "security": [
     {
-      "id": "GHSA-ghv9-86vm-4v8m",
-      "package": "cross-spawn (npm)",
-      "cvss": 9.2,
-      "status": "patched",
-      "first_seen": "2026-12-01",
-      "last_reported": "2026-12-01"
-    },
-    {
       "id": "GHSA-p6vx-979v-rg4c",
       "package": "seroval (npm)",
       "cvss": 9.8,
@@ -234,11 +226,6 @@
     }
   ],
   "ai": [
-    {
-      "id": "mistral/multimodal-embed",
-      "type": "modelo novo",
-      "first_seen": "2026-12-01"
-    },
     {
       "id": "google/gemini-4-live",
       "type": "modelo novo",
